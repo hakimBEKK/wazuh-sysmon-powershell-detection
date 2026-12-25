@@ -44,6 +44,20 @@ powershell.exe -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAiAFMATwBDAC0AT
 ## Full Investigation Report
 [Read the complete SOC Analyst Investigation Report](docs/investigation-report.md)
 
+## Lab Screenshots
+
+### 1. Sysmon Log Ingestion (`ossec.conf`)
+![Sysmon Localfile Config](01-ossec-sysmon-config.png)
+
+### 2. Custom Detection Rule (`Rule 100100` — Level 12)
+![Wazuh Rule 100100 Details](02-rule-100100-details.png)
+
+### 3. Encoded PowerShell Simulation (`SOC-SERVER`)
+![PowerShell Execution Test](03-powershell-execution.png)
+
+### 4. Wazuh Alert — Rule 100100 Fired on `SOC-SERVER`
+![Wazuh Rule 100100 Alert](04-wazuh-rule-100100-alert.png)
+
 ## Skills Demonstrated
 - Endpoint Telemetry Integration (Sysmon64 + Wazuh Agent)
 - Custom SIEM Detection Rule Writing (XML / PCRE2)
